@@ -2,24 +2,24 @@
   "schema_version": "1.0.0",
   "batch_id": "OPS-EXTRACT-R01-20261114",
   "batch_scope": "EXISTING_SHEETS_RECONCILIATION_NOT_NEW_PROVIDER_INGEST",
-  "readback_at_npt": "2026-11-27T10:47+05:45",
+  "readback_at_npt": "2026-11-29T02:38+05:45",
   "source_counts": {
     "workbooks": 7,
     "semantic_contracts": 7,
     "registered_google_docs_checked": 1,
-    "project_rows": 30,
-    "publication_settings": 30,
+    "project_rows": 32,
+    "publication_settings": 32,
     "message_sources": 2,
     "organizations": 9
   },
   "public_counts": {
-    "projects": 29,
+    "projects": 31,
     "reviewed_notices": 5,
     "work_reports": 3,
     "unverified_work_reports": 3
   },
   "source_dates": {
-    "projects": "2026-10-23",
+    "projects": "2026-11-28",
     "notifications": "2026-11-18",
     "progress": "2026-10-09"
   },
