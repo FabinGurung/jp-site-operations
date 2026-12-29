@@ -670,6 +670,29 @@
       "evidence_url": "https://docs.google.com/document/d/1TR8j5A1F2Z1f89Xlti0QnGm6EhOjlAwVn9eZvvxtbSY/edit",
       "result": "AI_ARTIFACT_VERIFIED__PR_QA_PENDING",
       "limitations": "Synthetic reconciliation test only; no live new-record writes. Name-only new project visibility."
+    },
+    {
+      "id": "OPS-DEC-20261229-OPERATIONS-CABINET",
+      "date_npt": "2026-12-29",
+      "decision": "29 December 2026 — JP Site Operations file cabinet and navigation-only R000008. Inventory 95 folders/388 files before reorganization; added four folders; 58 same-ID moves verified at destination with unchanged ACL. Registered 32 private project pairs and Manual updates tabs; 31 previously approved public records and all 204 prior external links retained, no new public targets or operational facts. More source Doc 08 V000004, R000008 prepared static artifact (33 file hashes; only More HTML changed), baseline R000006 operational data unchanged. Current project/choices workbook modification dates require separate owner-reviewed operational refresh; R000007 remains unpublished. PR #65; formal branch registration restores fail-closed validation. Production readback pending.",
+      "fact_sources": [
+        "directory",
+        "projects",
+        "choices"
+      ],
+      "code_owner": "GOOGLE_DOCS",
+      "artifacts": [
+        "publication/static-operations/more.html",
+        "publication/static-operations-manifest.json",
+        "ops/control/branch-lane-registry.json",
+        "scripts/validate_branch_registry.py",
+        "docs/operations/OPERATIONS_SOURCE_DECISIONS_MEMORY_WALL.md",
+        "ops/control/operations-source-decision-ledger.v1.json"
+      ],
+      "source_readback": "32/32 registered pairs and Manual updates tabs verified; 58/58 parent and ACL readbacks; exact source More HTML and R000008 artifact verified; static manifest and JS pass.",
+      "evidence_url": "https://docs.google.com/document/d/1aXFShRzvuLedKChqbnCuueR_2VPS7vhCIUr3-DzuWwo/edit",
+      "result": "AI_ARTIFACT_VERIFIED__PR_QA_PENDING",
+      "limitations": "Navigation only; original approved facts unchanged; pending deployment/readback; source access unchanged."
     }
   ]
 }
