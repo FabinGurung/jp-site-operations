@@ -2,7 +2,7 @@
   "schema": "JP_STATIC_RELEASE_V1",
   "source_authority": "GOOGLE_DOCS_AND_SHEETS",
   "prepared_by": "AI_CODE_MODE",
-  "prepared_at_npt": "2026-11-29T02:38+05:45",
+  "prepared_at_npt": "2026-12-29",
   "counts": {
     "projects": 31,
     "notices": 5,
@@ -30,7 +30,7 @@
     "index.html": "355d4bffd2d2c95b967013377ed454ec74560748985a6dc7ecacec56b7c9e027",
     "map.html": "0c042a68f0f2e1444acebdf0f19ddcc75d22797759826d762c86184ab70616c9",
     "memory-wall.html": "f2cbfbba799f04b629d043278926123ba600ef0c0d934528f6c9c12451b1b2a4",
-    "more.html": "f8e34e20af70ea864f1b6ce22709d9179f11456b03606d80eac3a46f3edcd228",
+    "more.html": "550e4c21dc2e7ea858231716b5b31c4f9a3a01325183fecb360e4f710f99258b",
     "operations.json": "694ee9453b1dedb0538ea2b9e9eb1d4ec9f34f9383f141e167413a732f70647b",
     "owner-help.html": "e1abcd0816c311057d842691b2d7e39ccad3802a48fcc73d2bd8001970851ee8",
     "progress.html": "33ccb5111b329e3c53b92f73e06231b78512697c123ad9d788647ecd2522aa07",
