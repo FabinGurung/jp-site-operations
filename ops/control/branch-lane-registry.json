@@ -1426,6 +1426,24 @@
         "docs/operations/OPERATIONS_SOURCE_DECISIONS_MEMORY_WALL.md",
         "ops/control/operations-source-decision-ledger.v1.json"
       ]
+    },
+    {
+      "branch_id": "OPS-SYS-OPERATIONS-CABINET-R30",
+      "branch_name": "chore/operations-cabinet-20261229",
+      "status": "ACTIVE_FEATURE_LANE",
+      "allowed_for_work": true,
+      "requires_pull_request": true,
+      "merge_base": "main",
+      "direct_pages_deploy": false,
+      "purpose": "Owner-requested Drive cabinet organization and navigation-only static More directory release; no new facts or permissions",
+      "allowed_paths": [
+        "publication/static-operations/more.html",
+        "publication/static-operations-manifest.json",
+        "ops/control/branch-lane-registry.json",
+        "scripts/validate_branch_registry.py",
+        "docs/operations/OPERATIONS_SOURCE_DECISIONS_MEMORY_WALL.md",
+        "ops/control/operations-source-decision-ledger.v1.json"
+      ]
     }
   ]
 }
